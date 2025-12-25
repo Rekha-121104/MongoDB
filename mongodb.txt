@@ -1,0 +1,87 @@
+{
+  "_id": {
+    "$oid": "694cd825ec55842c44cebea4"
+  },
+  "name": "Arun",
+  "email": "arun@gmail.com",
+  "mentor_id": {
+    "$oid": "694ce56cec55842c44cebead"
+  }
+}
+{
+  "_id": {
+    "$oid": "694ce56cec55842c44cebeab"
+  },
+  "name": "lily",
+  "email": "lily@gmail.com",
+  "mentor_id": {
+    "$oid": "694ce354ec55842c44cebeaa"
+  }
+}
+{
+  "_id": {
+    "$oid": "694cd825ec55842c44cebea5"
+  },
+  "topic": "MongoDB Aggregation",
+  "date": {
+    "$date": "2020-10-10T00:00:00.000Z"
+  }
+}
+{
+  "_id": {
+    "$oid": "694cddb2ec55842c44cebea6"
+  },
+  "task": "MongoDB Task",
+  "topic_id": {
+    "$oid": "694cd825ec55842c44cebea5"
+  },
+  "date": {
+    "$date": "2020-10-12T00:00:00.000Z"
+  },
+  "submitted_users": [
+    "user_id1",
+    "user_id2"
+  ]
+}
+{
+  "_id": {
+    "$oid": "694cdf50ec55842c44cebea7"
+  },
+  "user_id": {
+    "$oid": "694cd825ec55842c44cebea4"
+  },
+  "date": {
+    "$date": "2020-10-15T00:00:00.000Z"
+  },
+  "status": "adsent"
+}
+{
+  "_id": {
+    "$oid": "694cdfd3ec55842c44cebea8"
+  },
+  "user_id": {
+    "$oid": "694cd825ec55842c44cebea4"
+  },
+  "problems_solved": 120
+}
+{
+  "_id": {
+    "$oid": "694ce2acec55842c44cebea9"
+  },
+  "company": "Zoho",
+  "date": {
+    "$date": "2020-10-20T00:00:00.000Z"
+  },
+  "student_attented": {
+    "$oid": "694cd825ec55842c44cebea4"
+  }
+}
+{
+  "_id": {
+    "$oid": "694ce354ec55842c44cebeaa"
+  },
+  "name": "Suresh",
+  "mentees": {
+    "$oid": "694cd825ec55842c44cebea4"
+  }
+}
